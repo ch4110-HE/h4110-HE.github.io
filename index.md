@@ -12,3 +12,9 @@ This website will showcase my work in Python, data analysis, and public policy.
 
 Explore energy use intensity across New York City buildings through descriptive statistics and data analysis.
 :::
+
+:::{card} Project 2: Economic Development and Electricity Demand
+:link: project2/project2.ipynb
+
+Explore the relationship between GDP per capita and electricity demand across countries using World Bank and Our World in Data datasets.
+:::
