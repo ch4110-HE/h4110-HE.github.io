@@ -10,3 +10,6 @@ lab*.ipynb
 
 # MyST build outputs
 _build
+
+project2/WDICSV.csv
+project2/owid_energy.csv
