@@ -21,3 +21,10 @@ Explore the relationship between GDP per capita and electricity demand across co
 [View Project 2](./project2/project2.ipynb)
 :::
 
+:::{card} Project 3: Economic Growth and Life Expectancy
+
+Investigate the relationship between GDP per capita growth and life expectancy improvement across 142 countries from 1952 to 2007, using the Gapminder dataset.
+
+[View Project 3](project3/project3.ipynb)
+
+:::
